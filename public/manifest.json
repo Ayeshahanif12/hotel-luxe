@@ -1,0 +1,39 @@
+{
+  "name": "Luxe Haven - Premium Hotel Booking",
+  "short_name": "Luxe Haven",
+  "description": "Experience timeless luxury and unparalleled hospitality at Luxe Haven",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf9f7",
+  "theme_color": "#d4a650",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "lifestyle", "business"],
+  "screenshots": [
+    {
+      "src": "/screenshot-wide.png",
+      "sizes": "1200x600",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "/screenshot-narrow.png",
+      "sizes": "480x960",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ]
+}
