@@ -12,8 +12,8 @@ export const Footer: React.FC = () => {
     hotel: [
       { label: 'About Us', href: '/about' },
       { label: 'Our Services', href: '/services' },
-      { label: 'Careers', href: '/careers' },
-      { label: 'Press', href: '/press' },
+      { label: 'Our Rooms', href: '/rooms' },
+      { label: 'Contact', href: '/contact' },
     ],
     rooms: [
       { label: 'All Rooms', href: '/rooms' },
@@ -23,9 +23,9 @@ export const Footer: React.FC = () => {
     ],
     support: [
       { label: 'Contact Us', href: '/contact' },
-      { label: 'FAQ', href: '/faq' },
-      { label: 'Privacy Policy', href: '/privacy' },
-      { label: 'Terms of Service', href: '/terms' },
+      { label: 'FAQ', href: '/services' },
+      { label: 'Privacy Policy', href: '/about' },
+      { label: 'Terms of Service', href: '/register' },
     ],
   };
 
